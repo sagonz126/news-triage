@@ -51,6 +51,7 @@ f715c17467ef,ULVR.L,Unilever,2026-11-17,"Unilever raises volume growth outlook, 
 688352b91a45,ASML.AS,ASML,2026-11-13,ASML Lifts 2026 Revenue Guidance as Union Standoff and Buyback Run in Parallel,2026-11-13T14:01:52Z,2026-11-13T22:44:08Z,False,up,big,0.8,up,notable,-1.16,down,notable
 5cb268a4c370,UCG.MI,UniCredit,2026-11-23,UniCredit stock clears EU hurdle for Commerzbank control,2026-11-21T11:14:25Z,2026-11-21T13:36:02Z,True,up,big,0.8,none,noise,0.14,none,noise
 ada6bb6f1004,UCG.MI,UniCredit,2026-11-30,Poland Approves UniCredit Takeover of Commerzbank,2026-11-27T19:13:29Z,2026-11-28T14:20:32Z,True,up,big,0.8,none,noise,-0.63,none,noise
+3e0f7f214bad,SAF.PA,Safran,2026-12-03,Safran proposes Theon takeover at $4B equity valuation (SAFRF:OTCMKTS),2026-12-03T14:20:46Z,2026-12-04T19:54:11Z,False,up,big,0.8,none,noise,1.04,up,notable
 4768ecc5fd23,ULVR.L,Unilever,2026-11-11,UK watchdog demands competition remedies in $65 billion Unilever-McCormick food deal,2026-11-11T07:18:00Z,2026-11-11T12:21:59Z,True,down,notable,0.9,none,noise,-0.9,none,noise
 aece0fb60c08,ABBN.SW,ABB,2026-11-11,"ABB Robotics is supplying more than 1,700 robots for the production of a new generation of vehicles",2026-11-11T14:02:35Z,2026-11-11T19:04:04Z,False,up,notable,0.9,none,noise,1.0,up,notable
 e881a705fd04,ABBN.SW,ABB,2026-11-12,"BMW orders more than 1,700 ABB robots for next-generation vehicle production",2026-11-11T18:27:09Z,2026-11-11T19:04:04Z,True,up,notable,0.9,none,noise,-0.3,none,noise
@@ -66,7 +67,6 @@ a847fcf22e60,NOVO-B.CO,Novo Nordisk,2026-11-23,Novo Nordisk Pledges DKK 12.1 Bil
 19cedb424eeb,BRBY.L,Burberry,2026-11-25,Burberry reports 6% revenue growth in first half of FY27,2026-11-24T20:41:34Z,2026-11-26T01:10:20Z,False,up,notable,0.9,none,noise,0.96,none,noise
 13523e57723a,NOVN.SW,Novartis,2026-11-30,Novartis (SWX:NOVN) Posted Mixed Phase III Results In Hidradenitis Suppurativa,2026-11-30T13:12:57Z,2026-11-30T17:04:16Z,False,down,notable,0.9,none,noise,-1.1,down,notable
 f2d5f140a84b,NOVN.SW,Novartis,2026-12-01,Novartis’ Rhapsido delivers divergent Phase 3 results in improving skin disease,2026-11-30T16:38:47Z,2026-11-30T17:04:16Z,True,down,notable,0.9,none,noise,0.26,none,noise
-c41ef508fb7d,SAF.PA,Safran,2026-12-03,"Safran to acquire 70.1% stake in THEON, with intention to acquire full ownership",2026-12-03T05:48:32Z,2026-12-03T13:49:52Z,True,up,notable,0.9,none,noise,1.04,up,notable
 f4db7601a71c,DGE.L,Diageo,2026-11-12,Scotch whisky impounded by India in tariff dispute,2026-11-11T17:24:11Z,2026-11-12T03:55:33Z,True,down,notable,0.85,none,noise,0.68,none,noise
 bce37dc28064,SAN.MC,Banco Santander,2026-11-12,Banco Santander Boosts Exchange Offer Ratio by 5% to 0.4260 for Santander Brasil Minority Shares,2026-11-12T11:22:31Z,2026-11-12T22:55:33Z,False,up,notable,0.85,up,notable,-1.24,down,notable
 8fb2de1c97eb,SAN.MC,Banco Santander,2026-11-13,Banco Santander (SAN) Enhances Offer Terms for Santander Brasil Shareholders,2026-11-12T17:08:49Z,2026-11-12T22:55:33Z,True,up,notable,0.85,none,noise,0.03,none,noise
