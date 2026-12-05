@@ -259,12 +259,15 @@ a88dced6e34d,ALV.DE,Allianz,2026-12-03,"Allianz stock: Goldman raises target to 
 3ad159526ce7,RCO.PA,Remy Cointreau,2026-12-02,Rémy Cointreau to cut 15% of workforce in global restructuring plan,2026-12-02T12:10:25Z,2026-12-04T09:15:43Z,False,up,notable,0.8,down,notable,-0.06,none,noise
 34d8682bf60b,NOVN.SW,Novartis,2026-12-03,JP Morgan downgrades Novartis to Neutral from Overweight,2026-12-03T13:21:35Z,2026-12-04T09:17:27Z,False,down,notable,0.8,down,notable,-0.09,none,noise
 f64544657437,UBSG.SW,UBS,2026-12-03,Senate Committee Heaps Pressure on Swiss Banking Giant UBS Over Nazi Accounts,2026-12-03T14:18:00Z,2026-12-04T09:19:50Z,False,down,notable,0.8,none,noise,-1.12,down,notable
+95873f2fb32a,UBSG.SW,UBS,2026-12-04,Senator questions UBS charter over handling of Nazi probe,2026-12-03T22:05:46Z,2026-12-04T09:19:50Z,True,down,notable,0.8,down,notable,-0.62,none,noise
 ffa0e0818b5b,RR.L,Rolls-Royce,2026-12-03,Rolls-Royce Finds Faulty Part on Some A330s That Needs Replacing,2026-12-03T16:00:23Z,2026-12-04T09:20:12Z,False,down,notable,0.8,none,noise,1.74,up,notable
 5f1c9276c00b,MC.PA,LVMH,2026-12-03,LVMH appoints Damien Bertrand to lead Louis Vuitton from January 2027,2026-12-03T16:20:00Z,2026-12-04T09:25:15Z,False,none,notable,0.8,none,noise,0.65,none,noise
+bb26a3a77dde,ABBN.SW,ABB,2026-12-04,"ABB supplies 1,700 Robots for new generation BMW",2026-12-04T14:34:46Z,2026-12-04T19:53:50Z,False,up,notable,0.8,none,noise,-0.77,none,noise
 9f0c16772f23,MC.PA,LVMH,2026-11-12,LVMH | Asian clients desert Louis Vuitton's French stores,2026-11-12T06:51:39Z,2026-11-12T22:50:37Z,False,down,notable,0.75,none,noise,0.2,none,noise
 d6e2d2a64dd2,RO.SW,Roche,2026-11-19,Biocon gets EU nod for breast cancer blockbuster Perjeta biosimilar,2026-11-19T15:19:08Z,2026-11-20T14:09:12Z,False,down,notable,0.75,none,noise,0.18,none,noise
 06b9a10b6234,HM-B.ST,H&M,2026-11-23,"Swedish billionaire Stefan Persson's family lifts H&M stake to 69%, risking index exit",2026-11-22T12:40:28Z,2026-11-22T13:32:40Z,True,down,notable,0.75,none,noise,0.38,none,noise
 432d5303d3b8,ASML.AS,ASML,2026-12-03,Dutch lawmakers urge U.S. Congress to reject law that would cut ASML's revenue 10%,2026-12-03T11:00:00Z,2026-12-04T09:16:25Z,False,up,notable,0.75,down,notable,1.55,up,notable
+e2904de94d3b,RO.SW,Roche,2026-12-04,"Roche hit by cyberattack, with hackers seeking ransom",2026-12-04T10:47:36Z,2026-12-04T19:49:04Z,False,down,notable,0.75,none,noise,0.08,none,noise
 f16f19a88590,AZN.L,AstraZeneca,2026-11-11,AstraZeneca stock faces mixed FDA panel outcome on cancer drugs,2026-11-11T09:37:41Z,2026-11-11T12:11:48Z,True,down,notable,0.7,none,noise,-0.36,none,noise
 301729ee1436,SAN.MC,Banco Santander,2026-11-11,"Key facts: Santander target cut; Botín succession, chair powers may end",2026-11-11T06:00:00Z,2026-11-11T12:12:47Z,True,down,notable,0.7,down,notable,-0.23,none,noise
 29a2025987f6,IBE.MC,Iberdrola,2026-11-11,Iberdrola Readies A €6 Billion Grid Buildout In Spain,2026-11-11T06:58:38Z,2026-11-11T12:15:05Z,True,up,notable,0.7,none,noise,0.24,none,noise
@@ -336,6 +339,7 @@ ff5e8cd99689,AIR.PA,Airbus,2026-12-03,Airbus on track for record December after 
 8bb3d563e387,CPR.MI,Campari,2026-12-02,Constructive stance on MIB; UBS upgrades Campari,2026-12-02T11:10:44Z,2026-12-04T09:15:54Z,False,up,notable,0.7,up,notable,0.97,none,noise
 0bf7ee317721,ABI.BR,AB InBev,2026-12-02,UBS: AB InBev to See Continued Positive Volume Growth in FY27,2026-12-02T13:41:19Z,2026-12-04T09:15:54Z,False,up,notable,0.7,none,noise,0.72,none,noise
 092264c1de67,SAP.DE,SAP,2026-12-03,"SAP’s own research said companies have misjudged the future of work. Now, the $250 billion tech giant is reportedly weighing 10,000 job cuts",2026-12-03T16:01:16Z,2026-12-04T09:19:50Z,False,up,notable,0.7,down,notable,-1.0,none,noise
+117199960c7b,NESN.SW,Nestle,2026-12-04,"Texas sues Gerber, Nestle over claims of toxic metals in baby food",2026-12-04T15:26:15Z,2026-12-04T19:52:34Z,False,down,notable,0.7,none,noise,0.99,none,noise
 dac9f58f5a6f,SHEL.L,Shell,2026-11-12,THE SHELL LEAKS FILES — 11 NOVEMBER 2026,2026-11-11T21:57:24Z,2026-11-12T03:56:00Z,True,down,notable,0.6,none,noise,-0.18,none,noise
 c32feaf3e52f,MC.PA,LVMH,2026-11-16,"Luxury giants weigh price cuts as slump deepens; Gucci lowers prices, LVMH debates",2026-11-16T04:49:00Z,2026-11-17T00:55:48Z,False,down,notable,0.6,down,notable,0.34,none,noise
 6c28badb0982,CFR.SW,Richemont,2026-11-17,Richemont jewellery sales spike amid diamond takeover speculation,2026-11-17T00:01:57Z,2026-11-18T23:28:23Z,False,up,notable,0.6,none,noise,0.75,none,noise
@@ -514,6 +518,7 @@ d30270d9ad80,IBE.MC,Iberdrola,2026-12-02,Iberdrola issues €1bn green hybrid bo
 cb865e20f923,BATS.L,British American Tobacco,2026-12-03,Industrial Court Strikes Out Worker’s ₦32.6m Compensation Suit Against British American Tobacco,2026-12-03T11:00:00Z,2026-12-03T13:52:33Z,True,none,noise,0.8,none,noise,-1.07,down,notable
 dfccdeabd3a0,RMS.PA,Hermes,2026-12-03,RBC Capital Remains a Hold on Hermes International (HESAF),2026-12-03T08:08:24Z,2026-12-03T13:52:33Z,True,none,noise,0.8,none,noise,-0.01,none,noise
 85d68d67a099,OR.PA,L'Oreal,2026-12-03,"L’Oréal rules out buying Galderma, CFO Christophe Babule reveals",2026-12-03T11:38:25Z,2026-12-03T13:52:42Z,True,none,noise,0.8,none,noise,0.05,none,noise
+6c57c8f49365,1913.HK,Prada,2026-12-04,Prada Group becomes 1913 Group to bring its brands together,2026-12-03T08:48:06Z,2026-12-03T13:53:46Z,True,none,noise,0.8,none,noise,-0.95,none,noise
 ed2dbb26b869,NESN.SW,Nestle,2026-12-03,Nestle Invests Over CHF 200 Million Across Africa,2026-12-03T13:06:45Z,2026-12-04T09:17:36Z,False,none,noise,0.8,none,noise,-0.34,none,noise
 d18adc4bb04c,BBVA.MC,BBVA,2026-12-03,Onur Genç: “AI is a huge opportunity to add more value to our customers through even more personalized and proactive services”,2026-12-03T15:35:59Z,2026-12-04T09:20:32Z,False,none,noise,0.8,none,noise,-0.95,none,noise
 140c6e2c3781,CFR.SW,Richemont,2026-12-03,AZ Academy’s second cohort presents creative universes and business plans to Richemont leaders,2026-12-03T15:41:45Z,2026-12-04T09:25:25Z,False,none,noise,0.8,none,noise,0.42,none,noise
