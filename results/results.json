@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T23:30:48Z",
+  "updated_utc": "2026-12-07T17:31:10Z",
   "start_date": "2026-11-11",
   "all": {
     "llm": {
@@ -53,6 +53,6 @@
       "direction_n": 0
     }
   },
-  "headlines_labelled": 20580,
+  "headlines_labelled": 20630,
   "company_days_scored": 677
 }
