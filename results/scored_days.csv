@@ -310,6 +310,7 @@ ba09237022a2,BATS.L,British American Tobacco,2026-12-07,British American Tobacco
 2632ed1374d6,RMS.PA,Hermes,2026-12-07,Hermès International : Deutsche Bank revises his opinion and turns to Neutral,2026-12-07T09:26:38Z,2026-12-08T22:33:26Z,False,down,notable,0.8,none,noise,-1.52,down,notable
 363be661a809,KER.PA,Kering,2026-12-07,Kering stock: Deutsche Bank cuts price target to EUR 195,2026-12-07T11:00:46Z,2026-12-08T22:36:56Z,False,down,notable,0.8,down,notable,-0.89,none,noise
 2f40f3e9ab7a,NESN.SW,Nestle,2026-12-08,Nestle Faces $80 Million Ransom Demand Over Data Breach,2026-12-07T23:48:00Z,2026-12-08T22:41:53Z,False,down,notable,0.8,none,noise,-0.25,none,noise
+ba408e95675d,UBSG.SW,UBS,2026-12-08,UBS Weighs Changes to Global Businesses Amid Tougher Swiss Capital Requirements,2026-12-08T13:25:33Z,2026-12-09T07:47:37Z,False,up,notable,0.8,none,noise,0.36,none,noise
 9f0c16772f23,MC.PA,LVMH,2026-11-12,LVMH | Asian clients desert Louis Vuitton's French stores,2026-11-12T06:51:39Z,2026-11-12T22:50:37Z,False,down,notable,0.75,none,noise,0.2,none,noise
 d6e2d2a64dd2,RO.SW,Roche,2026-11-19,Biocon gets EU nod for breast cancer blockbuster Perjeta biosimilar,2026-11-19T15:19:08Z,2026-11-20T14:09:12Z,False,down,notable,0.75,none,noise,0.18,none,noise
 06b9a10b6234,HM-B.ST,H&M,2026-11-23,"Swedish billionaire Stefan Persson's family lifts H&M stake to 69%, risking index exit",2026-11-22T12:40:28Z,2026-11-22T13:32:40Z,True,down,notable,0.75,none,noise,0.38,none,noise
@@ -650,6 +651,8 @@ a96ec31f49c7,BATS.L,British American Tobacco,2026-12-02,British American Tobacco
 e5890cac4d90,BBVA.MC,BBVA,2026-12-04,BBVA Mexico supports Banca Mifel in a 180 million green bond issuance,2026-12-03T21:57:53Z,2026-12-04T09:20:32Z,True,none,noise,0.7,none,noise,-1.36,down,notable
 273363448c96,BRBY.L,Burberry,2026-12-04,Norges Bank Raises Stake in Burberry Group PLC to 3.02% Following Voting Rights Threshold Crossing,2026-12-04T16:15:00Z,2026-12-04T19:58:17Z,False,up,noise,0.7,up,notable,-1.19,down,notable
 d4599fb8d216,CFR.SW,Richemont,2026-12-07,COMPAGNIE FINANCIERE RICHEMONT : Deutsche Bank remains its Buy rating,2026-12-07T13:57:20Z,2026-12-08T22:36:42Z,False,up,noise,0.7,none,noise,-0.67,none,noise
+b747a07cfde5,SAN.MC,Banco Santander,2026-12-08,"Santander Outage Today: Is Santander Bank Down in Mexico? Users Report Login Failures, Online Banking Issues, Payment Errors and Banking App Service Problems | Check Downdetector Status",2026-12-08T07:09:21Z,2026-12-09T07:46:44Z,False,none,noise,0.7,none,noise,0.01,none,noise
+6fd4a03fe68c,ABBN.SW,ABB,2026-12-08,ABB Robotics And Meltio Enter Strategic Alliance To Help U.S. Manufacturers Produce And Repair Metal Parts On-Site,2026-12-08T13:36:47Z,2026-12-09T07:49:47Z,False,up,noise,0.7,none,noise,-0.01,none,noise
 5695d6fe9b45,SAF.PA,Safran,2026-11-11,Safran launches FleetLife predictive maintenance service for aircraft,2026-11-11T08:22:05Z,2026-11-11T12:15:53Z,True,up,noise,0.6,none,noise,-0.44,none,noise
 11a19b3b331b,KER.PA,Kering,2026-11-12,Kering stock faces a Balenciaga reset as Martine Rose starts,2026-11-11T16:37:23Z,2026-11-12T03:55:33Z,True,none,noise,0.6,none,noise,-0.06,none,noise
 0e3be82a846a,BBVA.MC,BBVA,2026-11-12,Moves – BBVA hires Thomas Moore for securitized products team,2026-11-11T18:33:17Z,2026-11-12T03:56:26Z,True,none,noise,0.6,none,noise,-0.38,none,noise
@@ -701,7 +704,6 @@ cb16c098ad6c,MONC.MI,Moncler,2026-11-30,"Uniqlo leads China’s winter jacket sa
 ba19d68b6485,MONC.MI,Moncler,2026-12-03,Brad Pitt's God's True Cashmere launches first clothing collaboration with Moncler,2026-12-03T14:34:36Z,2026-12-04T09:26:10Z,False,none,noise,0.6,none,noise,-0.56,none,noise
 58945f7252c3,MONC.MI,Moncler,2026-12-04,Brad Pitt and a Legendary Outdoor Brand Team Up for the Ultimate Winter Overshirt,2026-12-03T19:57:18Z,2026-12-04T09:26:10Z,True,none,noise,0.6,none,noise,-0.08,none,noise
 6926ccedbb36,BRBY.L,Burberry,2026-12-07,"This Week in Retail: Burberry Opens Beijing Winter Pop Up, Guerlain Opens Its Largest Spa, Mango Launches Rilly, Sephora Expands Quiet Hours, Aerie Opens Flatiron Flagship",2026-12-05T20:39:44Z,2026-12-05T23:21:53Z,True,none,noise,0.6,none,noise,-1.65,down,notable
-64d4f312fbcd,SAN.MC,Banco Santander,2026-12-08,"Banco Santander (Brasil) S.A. Board Approves Exoneration of Officers on December 7, 2026",2026-12-08T00:58:00Z,2026-12-08T22:42:05Z,False,none,noise,0.6,none,noise,0.01,none,noise
 3fc7396acc9f,RMS.PA,Hermes,2026-11-12,Hermès International stock faces China drag as leather goods hold up,2026-11-11T17:22:29Z,2026-11-12T22:50:46Z,False,down,noise,0.5,none,noise,-0.14,none,noise
 f72d4ba3ea1d,MONC.MI,Moncler,2026-11-12,Moncler’s Fifth Avenue Store Signals Luxury’s US Push,2026-11-11T17:06:59Z,2026-11-12T22:50:54Z,False,up,noise,0.5,none,noise,-0.3,none,noise
 4e4d29e62230,RMS.PA,Hermes,2026-11-13,The Missing Hermès Shares and LVMH’s Hidden Stake,2026-11-12T23:44:42Z,2026-11-13T03:30:23Z,True,none,noise,0.5,none,noise,-0.53,none,noise
@@ -717,6 +719,7 @@ d455a72a81f7,SAF.PA,Safran,2026-11-30,Tekna signs long-term powder supply agreem
 9a4e89f72077,MONC.MI,Moncler,2026-12-02,Augustinus Bader & Moncler Grenoble Launch Co-Branded Sunscreen,2026-12-02T13:57:00Z,2026-12-03T13:53:01Z,False,none,noise,0.5,none,noise,-0.33,none,noise
 9eed7b2eb378,ABI.BR,AB InBev,2026-12-03,5 Best Alcohol Stocks to Buy for 2027,2026-12-03T03:41:37Z,2026-12-04T09:15:54Z,False,none,noise,0.5,none,noise,-0.89,none,noise
 c2e36b43e0fc,ABBN.SW,ABB,2026-12-07,ABB (SWX:ABBN) Stock Looks Near Fair Value On Intelleqt Launch,2026-12-06T02:08:19Z,2026-12-06T04:06:09Z,True,none,noise,0.5,none,noise,-0.7,none,noise
+3c4edb79a18b,CFR.SW,Richemont,2026-12-08,COMPAGNIE FINANCIERE RICHEMONT : Goldman Sachs maintains a Buy rating,2026-12-08T13:20:30Z,2026-12-09T07:51:55Z,False,none,noise,0.5,none,noise,-0.33,none,noise
 8d4e1170e884,SAF.PA,Safran,2026-11-19,Rafale Source Code Stays in France: Partnership or Assembly?,2026-11-19T15:00:00Z,2026-11-19T23:47:21Z,False,none,noise,0.4,none,noise,-0.12,none,noise
 51b3e5413368,SAF.PA,Safran,2026-11-20,"Safran’s Naval Decoy Launcher NGDS HK Now Kills Too, 88 Guided 70mm Rockets Added Alongside Chaff, Flares",2026-11-19T18:08:21Z,2026-11-19T23:47:21Z,True,none,noise,0.4,none,noise,-0.45,none,noise
 59c049b6a12b,1913.HK,Prada,2026-11-25,Thai Star Becky Armstrong Enters Miu Miu’s Fashion Circle As Brand Ambassador,2026-11-24T09:44:38Z,2026-11-25T01:35:12Z,True,up,noise,0.3,none,noise,0.93,none,noise
