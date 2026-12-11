@@ -685,6 +685,7 @@ d09b0de2e1c2,TTE.PA,TotalEnergies,2026-12-10,ERG to Supply TotalEnergies With 53
 25cf0317c4c3,IBE.MC,Iberdrola,2026-12-10,"Iberdrola, S.A. : JP Morgan is Neutral",2026-12-10T08:19:27Z,2026-12-10T21:05:49Z,False,none,noise,0.8,none,noise,1.26,up,notable
 2f9fb68b6287,BBVA.MC,BBVA,2026-12-10,Moody's Ratings affirms BBVA's long-term deposit and senior unsecured debt ratings; outlook stable,2026-12-10T11:27:23Z,2026-12-10T21:05:49Z,False,none,noise,0.8,none,noise,-0.6,none,noise
 18e053791922,MONC.MI,Moncler,2026-12-10,"Moncler, FAO Schwarz Create Teddy Bear, Charms for Holiday Season",2026-12-10T09:54:57Z,2026-12-10T21:07:31Z,False,none,noise,0.8,none,noise,-0.58,none,noise
+5f16ad7c61f5,MC.PA,LVMH,2026-12-10,LVMH-MOET H/L/V UNSP/ADR (LVMUY) Stock Price and Data,2026-12-10T11:22:35Z,2026-12-11T12:11:21Z,False,none,noise,0.8,none,noise,-0.97,none,noise
 8f21eaa0c640,RO.SW,Roche,2026-11-11,Genentech at 50 and the making of modern biotech,2026-11-11T10:14:52Z,2026-11-11T12:10:46Z,True,none,noise,0.7,none,noise,-0.36,none,noise
 be8d052b34f4,TTE.PA,TotalEnergies,2026-11-11,"Consortia involving TotalEnergies, AG&P vie for $1.5 bln southern Vietnam LNG power plant",2026-11-11T09:21:29Z,2026-11-11T12:12:55Z,True,none,noise,0.7,none,noise,0.5,none,noise
 44ad77fbba2d,MC.PA,LVMH,2026-11-11,LVMH stock broadens AI rollout across six luxury sectors,2026-11-11T10:52:00Z,2026-11-11T12:22:26Z,True,none,noise,0.7,none,noise,-0.15,none,noise
@@ -749,8 +750,8 @@ b747a07cfde5,SAN.MC,Banco Santander,2026-12-08,"Santander Outage Today: Is Santa
 bf7befd03567,MC.PA,LVMH,2026-12-09,LVMH Own-Share Transaction Statement Submitted to AMF,2026-12-08T17:12:28Z,2026-12-09T07:54:22Z,True,none,noise,0.7,none,noise,-0.21,none,noise
 d5df1bdce408,SHEL.L,Shell,2026-12-10,Shell Looking to Sell Majority Stake in Idled Louisiana Refinery,2026-12-09T19:20:28Z,2026-12-10T01:37:00Z,True,none,noise,0.7,none,noise,0.09,none,noise
 cf942bab17c2,UBSG.SW,UBS,2026-12-10,US regulators to keep Citi consent orders in place; UBS considers business changes ahead of Swiss capital rules vote,2026-12-09T16:37:07Z,2026-12-10T01:37:43Z,True,none,noise,0.7,none,noise,0.21,none,noise
-3e22340b2016,MC.PA,LVMH,2026-12-10,Louis Vuitton Strengthens Hong Kong Presence With New Flagship Opening,2026-12-10T12:51:55Z,2026-12-10T21:06:50Z,False,none,noise,0.7,none,noise,-0.97,none,noise
 0743a9e5d93f,ITX.MC,Inditex,2026-12-10,INDITEX : Jefferies remains its Buy rating,2026-12-10T10:43:35Z,2026-12-10T21:07:41Z,False,up,noise,0.7,none,noise,-0.47,none,noise
+a46e5fce5220,ABBN.SW,ABB,2026-12-10,"ABB Repurchases 529,483 Shares During December 3-9, 2026",2026-12-10T15:52:55Z,2026-12-11T12:10:14Z,False,up,noise,0.7,none,noise,0.5,none,noise
 5695d6fe9b45,SAF.PA,Safran,2026-11-11,Safran launches FleetLife predictive maintenance service for aircraft,2026-11-11T08:22:05Z,2026-11-11T12:15:53Z,True,up,noise,0.6,none,noise,-0.44,none,noise
 11a19b3b331b,KER.PA,Kering,2026-11-12,Kering stock faces a Balenciaga reset as Martine Rose starts,2026-11-11T16:37:23Z,2026-11-12T03:55:33Z,True,none,noise,0.6,none,noise,-0.06,none,noise
 0e3be82a846a,BBVA.MC,BBVA,2026-11-12,Moves – BBVA hires Thomas Moore for securitized products team,2026-11-11T18:33:17Z,2026-11-12T03:56:26Z,True,none,noise,0.6,none,noise,-0.38,none,noise
@@ -805,7 +806,6 @@ ba19d68b6485,MONC.MI,Moncler,2026-12-03,Brad Pitt's God's True Cashmere launches
 4e8281610011,SAN.MC,Banco Santander,2026-12-09,Santander Bank Polska stock: Erste Group offer crosses 50%,2026-12-08T17:08:40Z,2026-12-09T07:46:44Z,True,none,noise,0.6,none,noise,0.55,none,noise
 26276b6dd1e5,IBE.MC,Iberdrola,2026-12-09,"Lidl and Iberdrola ally with bp to deploy more than 2,500 chargers and offer advantages on the electricity bill",2026-12-09T09:53:27Z,2026-12-10T01:38:09Z,False,none,noise,0.6,none,noise,-2.33,down,big
 9db750f1c7c5,SAP.DE,SAP,2026-12-10,SAP SE : JP Morgan reiterates its Buy rating,2026-12-10T10:37:45Z,2026-12-10T21:04:21Z,False,up,noise,0.6,none,noise,-1.36,down,notable
-d51cde796ecd,ABBN.SW,ABB,2026-12-10,"ABB Ltd (ABBN) Repurchased 529,483 Shares in One Week",2026-12-10T10:00:33Z,2026-12-10T21:05:49Z,False,up,noise,0.6,none,noise,0.5,none,noise
 3fc7396acc9f,RMS.PA,Hermes,2026-11-12,Hermès International stock faces China drag as leather goods hold up,2026-11-11T17:22:29Z,2026-11-12T22:50:46Z,False,down,noise,0.5,none,noise,-0.14,none,noise
 f72d4ba3ea1d,MONC.MI,Moncler,2026-11-12,Moncler’s Fifth Avenue Store Signals Luxury’s US Push,2026-11-11T17:06:59Z,2026-11-12T22:50:54Z,False,up,noise,0.5,none,noise,-0.3,none,noise
 4e4d29e62230,RMS.PA,Hermes,2026-11-13,The Missing Hermès Shares and LVMH’s Hidden Stake,2026-11-12T23:44:42Z,2026-11-13T03:30:23Z,True,none,noise,0.5,none,noise,-0.53,none,noise
