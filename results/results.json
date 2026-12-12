@@ -1,26 +1,26 @@
 {
-  "updated_utc": "2026-12-11T12:13:22Z",
+  "updated_utc": "2026-12-12T08:56:10Z",
   "start_date": "2026-11-11",
   "all": {
     "llm": {
-      "n": 829,
-      "size_accuracy": 0.452,
-      "move_precision": 0.258,
-      "move_recall": 0.577,
-      "direction_accuracy_on_moves": 0.561,
-      "direction_n": 132
+      "n": 866,
+      "size_accuracy": 0.455,
+      "move_precision": 0.264,
+      "move_recall": 0.582,
+      "direction_accuracy_on_moves": 0.557,
+      "direction_n": 140
     },
     "keyword_baseline": {
-      "n": 829,
-      "size_accuracy": 0.636,
-      "move_precision": 0.292,
-      "move_recall": 0.293,
+      "n": 866,
+      "size_accuracy": 0.633,
+      "move_precision": 0.286,
+      "move_recall": 0.277,
       "direction_accuracy_on_moves": 0.526,
       "direction_n": 57
     },
     "always_no_move": {
-      "n": 829,
-      "size_accuracy": 0.749,
+      "n": 866,
+      "size_accuracy": 0.746,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -29,30 +29,30 @@
   },
   "pre_close": {
     "llm": {
-      "n": 427,
-      "size_accuracy": 0.429,
-      "move_precision": 0.27,
-      "move_recall": 0.551,
-      "direction_accuracy_on_moves": 0.5,
-      "direction_n": 74
+      "n": 452,
+      "size_accuracy": 0.436,
+      "move_precision": 0.278,
+      "move_recall": 0.556,
+      "direction_accuracy_on_moves": 0.494,
+      "direction_n": 79
     },
     "keyword_baseline": {
-      "n": 427,
-      "size_accuracy": 0.637,
-      "move_precision": 0.352,
-      "move_recall": 0.322,
+      "n": 452,
+      "size_accuracy": 0.635,
+      "move_precision": 0.345,
+      "move_recall": 0.302,
       "direction_accuracy_on_moves": 0.541,
       "direction_n": 37
     },
     "always_no_move": {
-      "n": 427,
-      "size_accuracy": 0.724,
+      "n": 452,
+      "size_accuracy": 0.721,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
       "direction_n": 0
     }
   },
-  "headlines_labelled": 24953,
-  "company_days_scored": 829
+  "headlines_labelled": 25581,
+  "company_days_scored": 866
 }
