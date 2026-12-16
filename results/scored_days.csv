@@ -97,6 +97,7 @@ e1de95f7ea62,HM-B.ST,H&M,2026-12-08,"Citigroup downgrades H&M to sell (neutral),
 e73c29a49624,BRBY.L,Burberry,2026-12-10,Burberry (LSE:BRBY) turnaround in numbers: half-year profit more than triples to £62m,2026-12-10T11:26:00Z,2026-12-10T21:07:41Z,False,up,notable,0.9,none,noise,-1.12,down,notable
 2551e6f041c3,NOVN.SW,Novartis,2026-12-14,"Novartis stock: HSBC upgrades rating to Buy, lifts target to CHF 155",2026-12-12T10:49:17Z,2026-12-13T03:02:11Z,True,up,notable,0.9,up,notable,-1.02,down,notable
 871715565076,NESN.SW,Nestle,2026-12-14,"Nestlé confirms cyberattack exposing employee, consumer data as hackers reportedly demand $80 million ransom",2026-12-12T06:39:06Z,2026-12-13T03:02:20Z,True,down,notable,0.9,none,noise,0.25,none,noise
+631948c35003,SAN.MC,Banco Santander,2026-12-15,"Santander expects to exceed €15 billion in underlying profit for 2026, Botín to tell shareholders at EGM",2026-12-15T12:30:00Z,2026-12-16T05:11:20Z,False,up,notable,0.9,none,noise,-0.13,none,noise
 f4db7601a71c,DGE.L,Diageo,2026-11-12,Scotch whisky impounded by India in tariff dispute,2026-11-11T17:24:11Z,2026-11-12T03:55:33Z,True,down,notable,0.85,none,noise,0.68,none,noise
 bce37dc28064,SAN.MC,Banco Santander,2026-11-12,Banco Santander Boosts Exchange Offer Ratio by 5% to 0.4260 for Santander Brasil Minority Shares,2026-11-12T11:22:31Z,2026-11-12T22:55:33Z,False,up,notable,0.85,up,notable,-1.24,down,notable
 8fb2de1c97eb,SAN.MC,Banco Santander,2026-11-13,Banco Santander (SAN) Enhances Offer Terms for Santander Brasil Shareholders,2026-11-12T17:08:49Z,2026-11-12T22:55:33Z,True,up,notable,0.85,none,noise,0.03,none,noise
@@ -396,6 +397,8 @@ cbbe0dbe3feb,ULVR.L,Unilever,2026-12-14,South Africa moves to protect local fact
 75163dfe3daf,SAF.PA,Safran,2026-12-14,Safran’s €3.9bn Theon defence deal reflects Europe’s military build-up,2026-12-14T06:02:44Z,2026-12-14T10:55:48Z,True,up,notable,0.8,none,noise,-1.2,down,notable
 30dba9c91ab8,OR.PA,L'Oreal,2026-12-14,L'Oréal : Upgraded to Neutral by Deutsche Bank,2026-12-14T09:20:28Z,2026-12-14T10:56:45Z,True,up,notable,0.8,up,notable,0.55,none,noise
 2c11d768cad3,NOVO-B.CO,Novo Nordisk,2026-12-14,NYSE Composite Stock in Focus: Novo Nordisk (NYSE:NVO) Wins an FDA Nod for Its Pill,2026-12-14T05:21:00Z,2026-12-15T08:46:26Z,False,up,notable,0.8,up,notable,-1.25,down,notable
+007affca9f1b,NESN.SW,Nestle,2026-12-15,"Deutsche Bank upgrades Nestle, L’Oreal and cuts Danone in EU Staples rejig",2026-12-15T08:02:00Z,2026-12-15T08:48:38Z,True,up,notable,0.8,none,notable,1.19,up,notable
+09c07da18350,ABBN.SW,ABB,2026-12-15,ABB Ltd : Barclays gives a Sell rating,2026-12-14T19:52:23Z,2026-12-15T08:52:33Z,True,down,notable,0.8,none,noise,-0.41,none,noise
 9f0c16772f23,MC.PA,LVMH,2026-11-12,LVMH | Asian clients desert Louis Vuitton's French stores,2026-11-12T06:51:39Z,2026-11-12T22:50:37Z,False,down,notable,0.75,none,noise,0.2,none,noise
 d6e2d2a64dd2,RO.SW,Roche,2026-11-19,Biocon gets EU nod for breast cancer blockbuster Perjeta biosimilar,2026-11-19T15:19:08Z,2026-11-20T14:09:12Z,False,down,notable,0.75,none,noise,0.18,none,noise
 06b9a10b6234,HM-B.ST,H&M,2026-11-23,"Swedish billionaire Stefan Persson's family lifts H&M stake to 69%, risking index exit",2026-11-22T12:40:28Z,2026-11-22T13:32:40Z,True,down,notable,0.75,none,noise,0.38,none,noise
@@ -613,6 +616,7 @@ c4ee3b8aff67,RI.PA,Pernod Ricard,2026-12-11,Pernod Ricard Automates Receivables 
 d20929744fff,IBE.MC,Iberdrola,2026-12-14,"Iberdrola, S.A. : Jefferies reaffirms its Neutral rating",2026-12-14T08:33:26Z,2026-12-15T08:46:26Z,False,none,noise,0.9,none,noise,1.51,up,notable
 ae242c58225a,ENR.DE,Siemens Energy,2026-12-14,Siemens Energy India sets TDS rates for ₹12 per share FY26 dividend,2026-12-14T14:47:39Z,2026-12-15T08:52:41Z,False,none,noise,0.9,none,noise,0.51,none,noise
 9b6c6aa554f8,RCO.PA,Remy Cointreau,2026-12-14,Rémy Martin reveals Lunar New Year editions,2026-12-14T12:47:13Z,2026-12-15T08:56:22Z,False,none,noise,0.9,none,noise,-0.62,none,noise
+a245937b5a48,CFR.SW,Richemont,2026-12-15,"L’ÉCOLE, School of Jewelry Arts, supported by Van Cleef & Arpels announces the second edition of L’ÉCOLE Festival",2026-12-15T13:14:28Z,2026-12-16T05:19:26Z,False,none,noise,0.9,none,noise,-1.16,down,notable
 15a5cf6fd3b6,CPR.MI,Campari,2026-11-11,Campari stock keeps outlook as aperitifs lift nine-month sales,2026-11-11T01:48:00Z,2026-11-11T12:27:33Z,True,none,noise,0.8,none,noise,-0.33,none,noise
 6a7a0ec9a6b3,BBVA.MC,BBVA,2026-11-11,BBVA : Corporate Presentation 3Q26,2026-11-11T14:16:06Z,2026-11-11T19:04:17Z,False,none,noise,0.8,none,noise,-0.63,none,noise
 185721c5d60c,ITX.MC,Inditex,2026-11-11,Inditex backs $400m fund to help fashion suppliers cut carbon and waste,2026-11-11T12:14:53Z,2026-11-12T03:55:33Z,False,none,noise,0.8,down,notable,-0.71,none,noise
@@ -882,6 +886,7 @@ a7b29ef4ab7a,SAP.DE,SAP,2026-12-11,SAP stock: JP Morgan keeps EUR 275 target and
 d61173e1e4de,HM-B.ST,H&M,2026-12-11,H&M’s 2.1 Million Discarded Garments Put Fashion’s Supply Chain Under The Spotlight,2026-12-11T10:17:35Z,2026-12-11T12:12:17Z,True,down,noise,0.6,none,noise,0.6,none,noise
 f3f44d52a079,ABBN.SW,ABB,2026-12-14,"ABB stock: Rotork deal clears regulatory hurdle, crane project added",2026-12-12T10:29:25Z,2026-12-13T03:02:46Z,True,up,noise,0.6,none,noise,0.55,none,noise
 065115d3d39c,HM-B.ST,H&M,2026-12-14,"Savills secures H&M, ARKET and Weekday commitment to 340 Oxford Street",2026-12-14T10:09:01Z,2026-12-14T10:56:54Z,True,up,noise,0.6,none,noise,0.09,none,noise
+baf98e635949,1913.HK,Prada,2026-12-15,EXCLUSIVE: Miu Miu Partners With LACMA on Yearlong Film Initiative,2026-12-15T06:00:53Z,2026-12-15T08:54:24Z,False,none,noise,0.6,none,noise,-0.72,none,noise
 3fc7396acc9f,RMS.PA,Hermes,2026-11-12,Hermès International stock faces China drag as leather goods hold up,2026-11-11T17:22:29Z,2026-11-12T22:50:46Z,False,down,noise,0.5,none,noise,-0.14,none,noise
 f72d4ba3ea1d,MONC.MI,Moncler,2026-11-12,Moncler’s Fifth Avenue Store Signals Luxury’s US Push,2026-11-11T17:06:59Z,2026-11-12T22:50:54Z,False,up,noise,0.5,none,noise,-0.3,none,noise
 4e4d29e62230,RMS.PA,Hermes,2026-11-13,The Missing Hermès Shares and LVMH’s Hidden Stake,2026-11-12T23:44:42Z,2026-11-13T03:30:23Z,True,none,noise,0.5,none,noise,-0.53,none,noise
