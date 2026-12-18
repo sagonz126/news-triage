@@ -161,6 +161,7 @@ f178c1f2b47b,ASML.AS,ASML,2026-12-14,ASML Holding stock: US chip restrictions de
 611b3da771c7,RMS.PA,Hermes,2026-12-14,Hermès International : Downgraded to Sell by Barclays,2026-12-14T13:40:20Z,2026-12-15T08:54:06Z,False,down,notable,0.85,down,notable,-0.18,none,noise
 6961f3124d46,NOVN.SW,Novartis,2026-12-15,Novartis Wins FDA Approval for Khondaya in Sjögren’s,2026-12-15T13:23:47Z,2026-12-16T05:08:16Z,False,up,notable,0.85,up,notable,1.36,up,notable
 e4149ec73870,NOVN.SW,Novartis,2026-12-16,Novartis Receives FDA Approval for Khondaya as First Targeted Sjögren’s Disease Treatment,2026-12-15T19:39:10Z,2026-12-16T05:08:16Z,True,up,notable,0.85,up,notable,0.35,none,noise
+99553137cc7d,NESN.SW,Nestle,2026-12-17,"Nestle Malaysia to sell ice cream business for RM1.8 bil, special dividend incoming",2026-12-17T05:34:25Z,2026-12-17T21:21:43Z,False,up,notable,0.85,none,noise,-2.72,down,big
 a0317c9baa00,SIE.DE,Siemens,2026-11-11,Siemens buys Lauterbach,2026-11-11T06:11:15Z,2026-11-11T12:12:28Z,True,up,notable,0.8,none,noise,0.99,none,noise
 427fa22ea613,NOVO-B.CO,Novo Nordisk,2026-11-11,Novo Nordisk stock faces FDA warning over rare vision risk,2026-11-11T11:07:35Z,2026-11-11T12:14:47Z,True,down,notable,0.8,down,notable,-0.14,none,noise
 e88f98168e3d,AIR.PA,Airbus,2026-11-11,"Cathay Pacific orders 11 more Airbus A330neos, raising total to 41",2026-11-11T08:12:47Z,2026-11-11T12:21:26Z,True,up,notable,0.8,none,noise,0.41,none,noise
@@ -434,6 +435,7 @@ c391e54117c7,RO.SW,Roche,2026-12-15,Genentech’s Wilserdly approved by FDA for 
 3cb4811e8e32,ULVR.L,Unilever,2026-12-16,"Wells Fargo initiates coverage of Unilever at Overweight, sets price target at $80",2026-12-16T14:52:59Z,2026-12-16T16:11:29Z,True,up,notable,0.8,none,noise,0.27,none,noise
 cd6eb49b9523,KER.PA,Kering,2026-12-15,AlphaValue/Baader Europe: Kering's Turnaround Complicated by Continued China Weakness,2026-12-15T11:57:17Z,2026-12-16T16:12:00Z,False,down,notable,0.8,none,noise,-0.48,none,noise
 bb7e98c0eff4,ITX.MC,Inditex,2026-12-16,Zara Owner Tops LVMH in Market Value for First Time Since 2017,2026-12-16T11:01:58Z,2026-12-16T16:12:17Z,True,up,notable,0.8,up,notable,0.04,none,noise
+1b65ad47dd6b,NOVN.SW,Novartis,2026-12-17,FDA approves Novartis' Khondaya as first targeted therapy for Sjögren's disease,2026-12-16T18:10:15Z,2026-12-16T23:31:36Z,True,up,notable,0.8,none,noise,-1.15,down,notable
 9f0c16772f23,MC.PA,LVMH,2026-11-12,LVMH | Asian clients desert Louis Vuitton's French stores,2026-11-12T06:51:39Z,2026-11-12T22:50:37Z,False,down,notable,0.75,none,noise,0.2,none,noise
 d6e2d2a64dd2,RO.SW,Roche,2026-11-19,Biocon gets EU nod for breast cancer blockbuster Perjeta biosimilar,2026-11-19T15:19:08Z,2026-11-20T14:09:12Z,False,down,notable,0.75,none,noise,0.18,none,noise
 06b9a10b6234,HM-B.ST,H&M,2026-11-23,"Swedish billionaire Stefan Persson's family lifts H&M stake to 69%, risking index exit",2026-11-22T12:40:28Z,2026-11-22T13:32:40Z,True,down,notable,0.75,none,noise,0.38,none,noise
@@ -538,6 +540,7 @@ f6736dc22db8,ASML.AS,ASML,2026-12-16,UBS Puts ASML High-NA at €9B a Year by 20
 09f0f7cbdf1b,DGE.L,Diageo,2026-12-16,Carlsberg to Distribute Guinness Across Nine European Markets in New Long Term Partnership with Diageo,2026-12-15T17:45:11Z,2026-12-16T05:20:01Z,True,up,notable,0.7,none,noise,0.11,none,noise
 1ffe7ccfc5bc,NESN.SW,Nestle,2026-12-16,Nestlé hit with lawsuit as cyberattack fallout escalates,2026-12-16T09:50:55Z,2026-12-16T16:08:46Z,True,down,notable,0.7,down,notable,-0.53,none,noise
 54f18d0b6536,OR.PA,L'Oreal,2026-12-16,L’Oréal reported to take 10% Armani stake in €800M deal,2026-12-16T15:23:01Z,2026-12-16T16:11:51Z,True,up,notable,0.7,none,noise,-0.42,none,noise
+e48affacee23,RO.SW,Roche,2026-12-17,Roche Holding stock: Citi raises target to CHF 475,2026-12-16T16:52:49Z,2026-12-16T23:31:36Z,True,up,notable,0.7,up,notable,0.13,none,noise
 dac9f58f5a6f,SHEL.L,Shell,2026-11-12,THE SHELL LEAKS FILES — 11 NOVEMBER 2026,2026-11-11T21:57:24Z,2026-11-12T03:56:00Z,True,down,notable,0.6,none,noise,-0.18,none,noise
 c32feaf3e52f,MC.PA,LVMH,2026-11-16,"Luxury giants weigh price cuts as slump deepens; Gucci lowers prices, LVMH debates",2026-11-16T04:49:00Z,2026-11-17T00:55:48Z,False,down,notable,0.6,down,notable,0.34,none,noise
 6c28badb0982,CFR.SW,Richemont,2026-11-17,Richemont jewellery sales spike amid diamond takeover speculation,2026-11-17T00:01:57Z,2026-11-18T23:28:23Z,False,up,notable,0.6,none,noise,0.75,none,noise
@@ -817,6 +820,8 @@ fed42697da07,SU.PA,Schneider Electric,2026-12-15,Schneider Electric promotes Jan
 c559d5978c20,TTE.PA,TotalEnergies,2026-12-16,TotalEnergies and Sembcorp team up on LNG bunkering in Singapore,2026-12-16T13:20:09Z,2026-12-16T16:10:09Z,True,none,noise,0.8,none,noise,0.49,none,noise
 7f88066e98d3,ABBN.SW,ABB,2026-12-16,ABB Ltd : Deutsche Bank is Neutral,2026-12-16T09:07:11Z,2026-12-16T16:10:52Z,True,none,noise,0.8,none,noise,-0.29,none,noise
 75ea41ba0d60,BRBY.L,Burberry,2026-12-16,Burberry concludes 170th anniversary celebrations in Shanghai with exhibition 'Ever Forward: The Archive on Stage',2026-12-16T15:08:51Z,2026-12-16T16:12:08Z,True,none,noise,0.8,none,noise,-1.77,down,notable
+1cd25ec42df3,ABBN.SW,ABB,2026-12-17,ABB and Meltio target on-site metal part production,2026-12-17T14:32:38Z,2026-12-17T21:24:21Z,False,none,noise,0.8,none,noise,0.97,none,noise
+ca5359543758,CFR.SW,Richemont,2026-12-17,Scott Ruerup named CEO of luxury golf brand G/Fore,2026-12-17T09:07:29Z,2026-12-17T21:26:26Z,False,none,noise,0.8,none,noise,-0.18,none,noise
 5a902484ed72,1913.HK,Prada,2026-12-17,| Why Prada's new 1913 name matters more than shoppers will notice,2026-12-17T04:48:51Z,2026-12-17T21:26:38Z,False,none,noise,0.8,none,noise,-0.27,none,noise
 8f21eaa0c640,RO.SW,Roche,2026-11-11,Genentech at 50 and the making of modern biotech,2026-11-11T10:14:52Z,2026-11-11T12:10:46Z,True,none,noise,0.7,none,noise,-0.36,none,noise
 be8d052b34f4,TTE.PA,TotalEnergies,2026-11-11,"Consortia involving TotalEnergies, AG&P vie for $1.5 bln southern Vietnam LNG power plant",2026-11-11T09:21:29Z,2026-11-11T12:12:55Z,True,none,noise,0.7,none,noise,0.5,none,noise
