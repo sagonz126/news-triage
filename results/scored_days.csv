@@ -8,7 +8,6 @@ b25428a80bfd,SIE.DE,Siemens,2026-11-16,Siemens Posts Record €108.2 Billion in 
 c23a358d92bf,CFR.SW,Richemont,2026-11-16,Richemont profit jumps 39% despite weaker second-quarter momentum,2026-11-15T09:00:00Z,2026-11-15T12:51:39Z,True,up,big,0.95,none,notable,1.93,up,notable
 1da667dc4dbf,UBSG.SW,UBS,2026-11-24,Swiss Lawmakers Back 90% CET1 Proposal in Defeat for UBS,2026-11-24T14:03:53Z,2026-11-25T01:33:12Z,False,down,big,0.95,none,noise,-0.72,none,noise
 edb3d5732c3b,RCO.PA,Remy Cointreau,2026-11-25,"Remy Cointreau Lifts Profit Forecast, Expands on Overhaul Plan",2026-11-25T11:45:08Z,2026-11-26T01:08:09Z,False,up,big,0.95,none,noise,6.93,up,big
-a735b14a6e42,NOVO-B.CO,Novo Nordisk,2026-12-18,Novo Nordisk obesity jab wins US approval as it battles to catch Eli Lilly,2026-12-17T23:19:44Z,2026-12-18T02:29:25Z,True,up,big,0.95,up,notable,-2.08,down,big
 bbc61956950a,BATS.L,British American Tobacco,2026-11-11,Key facts: British American Tobacco Forecasts 5%-8% EPS Growth; Plans $1.3 Billion Buyback; JPMorgan Reinstates Overweight Rating,2026-11-11T08:00:00Z,2026-11-11T12:22:17Z,True,up,big,0.9,up,notable,-0.4,none,noise
 b65007115644,ENR.DE,Siemens Energy,2026-11-12,"Siemens Energy Reports Record Year, Sets New 2030 Targets",2026-11-11T17:22:34Z,2026-11-11T19:04:17Z,True,up,big,0.9,up,notable,-0.1,none,noise
 bbdf765bef17,RR.L,Rolls-Royce,2026-11-12,Rolls-Royce unveils £1.5bn buyback as strong order book underpins FY outlook,2026-11-12T09:00:56Z,2026-11-12T22:50:01Z,False,up,big,0.9,up,notable,0.96,none,noise
@@ -79,8 +78,6 @@ ada6bb6f1004,UCG.MI,UniCredit,2026-11-30,Poland Approves UniCredit Takeover of C
 07356901b589,RI.PA,Pernod Ricard,2026-12-15,Pernod Ricard India $1 Billion IPO Docs May Be Filed This Month,2026-12-15T06:12:00Z,2026-12-15T08:56:12Z,True,up,big,0.8,none,noise,0.29,none,noise
 15c6abc773f9,AZN.L,AstraZeneca,2026-12-16,AZN: AstraZeneca to buy Rhythm for $10.1B cash upfront,2026-12-16T11:04:12Z,2026-12-16T16:08:46Z,True,down,big,0.8,none,noise,-0.59,none,noise
 9cd349cfab96,SIE.DE,Siemens,2026-12-16,Siemens (XTRA:SIE) Agrees Healthineers Spin Off For Full Independence,2026-12-16T15:14:43Z,2026-12-16T16:09:59Z,True,up,big,0.8,none,noise,-1.14,down,notable
-1142291ae11e,AZN.L,AstraZeneca,2026-12-18,AstraZeneca agrees $11.2bn deal for rare obesity drugmaker Rhythm,2026-12-17T19:41:37Z,2026-12-17T21:21:30Z,True,down,big,0.8,none,noise,-0.93,none,noise
-66e1425bef04,ULVR.L,Unilever,2026-12-18,Unilever Plans $44.8 Billion Food Deal as Beauty Sales Grow Faster,2026-12-17T20:44:09Z,2026-12-17T21:26:14Z,True,up,big,0.7,none,noise,-0.6,none,noise
 5ca4091aa22b,BATS.L,British American Tobacco,2026-12-08,British American Tobacco cuts 2026 profit outlook as taxes and cost of living bite,2026-12-08T11:30:00Z,2026-12-09T07:51:36Z,False,down,notable,0.95,down,notable,-0.43,none,noise
 4768ecc5fd23,ULVR.L,Unilever,2026-11-11,UK watchdog demands competition remedies in $65 billion Unilever-McCormick food deal,2026-11-11T07:18:00Z,2026-11-11T12:21:59Z,True,down,notable,0.9,none,noise,-0.9,none,noise
 aece0fb60c08,ABBN.SW,ABB,2026-11-11,"ABB Robotics is supplying more than 1,700 robots for the production of a new generation of vehicles",2026-11-11T14:02:35Z,2026-11-11T19:04:04Z,False,up,notable,0.9,none,noise,1.0,up,notable
@@ -114,9 +111,6 @@ c6f40d1c6e01,SIE.DE,Siemens,2026-12-15,Siemens Mobility Gets Order Valued Above 
 8583ead792f1,SAN.MC,Banco Santander,2026-12-16,"Santander says underlying profit to top €15 billion in 2026, plans Brazil expansion",2026-12-15T17:11:47Z,2026-12-16T05:11:20Z,True,up,notable,0.9,none,noise,-0.34,none,noise
 feb18f4c497b,KER.PA,Kering,2026-12-16,Kering stock: AlphaValue lowers rating and target to EUR 194,2026-12-15T16:32:47Z,2026-12-16T16:12:00Z,True,down,notable,0.9,down,notable,-2.15,down,big
 7d7eee6a0fff,NOVO-B.CO,Novo Nordisk,2026-12-16,Novo Nordisk gains EU approval for first oral Wegovy pill,2026-12-16T13:39:09Z,2026-12-16T23:34:26Z,False,up,notable,0.9,up,notable,1.38,up,notable
-7988eb1d2b19,DGE.L,Diageo,2026-12-18,"United Spirits, a Diageo PLC Subsidiary, Finalizes Sale of Royal Challengers Bengaluru Stake for INR 166.6 Billion",2026-12-17T17:07:00Z,2026-12-17T21:27:01Z,True,none,notable,0.9,none,noise,-0.48,none,noise
-717c27d71cde,UCG.MI,UniCredit,2026-12-18,Key facts: UniCredit wins Commerzbank control despite slim premium; will redeem notes early,2026-12-18T08:00:00Z,2026-12-18T11:37:14Z,True,up,notable,0.9,up,notable,0.05,none,noise
-c49c35bd5569,MC.PA,LVMH,2026-12-18,LVMH Draws a Third Brokerage Downgrade as Luxury Index Hits Four-Year Low,2026-12-18T13:22:59Z,2026-12-18T21:31:39Z,False,down,notable,0.9,down,notable,0.24,none,noise
 f4db7601a71c,DGE.L,Diageo,2026-11-12,Scotch whisky impounded by India in tariff dispute,2026-11-11T17:24:11Z,2026-11-12T03:55:33Z,True,down,notable,0.85,none,noise,0.68,none,noise
 bce37dc28064,SAN.MC,Banco Santander,2026-11-12,Banco Santander Boosts Exchange Offer Ratio by 5% to 0.4260 for Santander Brasil Minority Shares,2026-11-12T11:22:31Z,2026-11-12T22:55:33Z,False,up,notable,0.85,up,notable,-1.24,down,notable
 8fb2de1c97eb,SAN.MC,Banco Santander,2026-11-13,Banco Santander (SAN) Enhances Offer Terms for Santander Brasil Shareholders,2026-11-12T17:08:49Z,2026-11-12T22:55:33Z,True,up,notable,0.85,none,noise,0.03,none,noise
@@ -172,8 +166,6 @@ e4149ec73870,NOVN.SW,Novartis,2026-12-16,Novartis Receives FDA Approval for Khon
 886681ed22f1,TTE.PA,TotalEnergies,2026-12-17,ExxonMobil Approves Papua LNG Project with Annual Capacity of 6 Million Tonnes and 2031 Startup Target,2026-12-17T11:26:43Z,2026-12-17T12:00:08Z,True,up,notable,0.85,none,noise,0.57,none,noise
 3b75f997ad61,OR.PA,L'Oreal,2026-12-17,L'Oréal to acquire 10% of Giorgio Armani's share capital and obtain a seat on the board of directors,2026-12-17T08:12:00Z,2026-12-17T12:02:31Z,True,up,notable,0.85,none,noise,-2.04,down,big
 99553137cc7d,NESN.SW,Nestle,2026-12-17,"Nestle Malaysia to sell ice cream business for RM1.8 bil, special dividend incoming",2026-12-17T05:34:25Z,2026-12-17T21:21:43Z,False,up,notable,0.85,none,noise,-2.72,down,big
-f202bf523322,TTE.PA,TotalEnergies,2026-12-18,TotalEnergies And Partners Approve $14bn Papua LNG Project,2026-12-18T07:49:07Z,2026-12-18T11:29:42Z,True,up,notable,0.85,none,noise,0.37,none,noise
-bb12b2ef637e,ENR.DE,Siemens Energy,2026-12-18,Siemens Energy's Omterra Brand Secures €2.7 Billion Egypt Servicing Contract and Turkish Grid Pact,2026-12-18T12:33:36Z,2026-12-18T21:29:33Z,False,up,notable,0.85,none,noise,-0.28,none,noise
 a0317c9baa00,SIE.DE,Siemens,2026-11-11,Siemens buys Lauterbach,2026-11-11T06:11:15Z,2026-11-11T12:12:28Z,True,up,notable,0.8,none,noise,0.99,none,noise
 427fa22ea613,NOVO-B.CO,Novo Nordisk,2026-11-11,Novo Nordisk stock faces FDA warning over rare vision risk,2026-11-11T11:07:35Z,2026-11-11T12:14:47Z,True,down,notable,0.8,down,notable,-0.14,none,noise
 e88f98168e3d,AIR.PA,Airbus,2026-11-11,"Cathay Pacific orders 11 more Airbus A330neos, raising total to 41",2026-11-11T08:12:47Z,2026-11-11T12:21:26Z,True,up,notable,0.8,none,noise,0.41,none,noise
@@ -456,19 +448,12 @@ d9c5c8325fed,SAN.MC,Banco Santander,2026-12-17,Banco Santander Gets ECB Approval
 bf401c10d0f7,UBSG.SW,UBS,2026-12-17,UBS Funds Arm Wins £70 Billion Mandate From Scottish Widows,2026-12-17T09:53:11Z,2026-12-17T12:00:58Z,True,up,notable,0.8,up,notable,1.52,up,notable
 689356564281,ENR.DE,Siemens Energy,2026-12-17,Siemens Energy Locks In Copper Supplies Through 2032 as Grid Unit's Growth Story Takes Shape,2026-12-17T10:43:10Z,2026-12-17T12:02:04Z,True,up,notable,0.8,none,noise,1.34,up,notable
 fbaae1c5a635,SAF.PA,Safran,2026-12-17,Safran and the Ministry of Defence: £338m in Contracts Safran S.A.,2026-12-17T11:30:15Z,2026-12-17T12:02:04Z,True,up,notable,0.8,none,noise,-0.26,none,noise
-416e75aefcc1,NESN.SW,Nestle,2026-12-18,Nestle Malaysia exits ice cream business,2026-12-17T21:00:50Z,2026-12-17T21:22:27Z,True,up,notable,0.8,none,noise,-0.33,none,noise
 54b367ec35a1,SHEL.L,Shell,2026-12-17,Shell (LSE:SHEL) Lands $16.4 Billion Canada Deal And LNG Expansion Push,2026-12-17T09:10:43Z,2026-12-17T21:22:27Z,False,up,notable,0.8,none,noise,0.99,none,noise
 f5111c3aad23,BBVA.MC,BBVA,2026-12-17,"Santander, BBVA get ECB approval to use 'Danish compromise' on insurance holdings",2026-12-17T14:18:06Z,2026-12-17T21:24:21Z,False,up,notable,0.8,up,notable,0.6,none,noise
-31ac8d84e59a,BBVA.MC,BBVA,2026-12-18,"Santander, BBVA get ECB approval to use 'Danish compromise' on in",2026-12-17T17:17:43Z,2026-12-17T21:24:21Z,True,up,notable,0.8,up,notable,-0.24,none,noise
 450d47943234,AIR.PA,Airbus,2026-12-17,Airbus and the Ministry of Defence: £4.7bn in ContractsAirbus SE,2026-12-17T13:15:59Z,2026-12-17T21:25:14Z,False,up,notable,0.8,none,noise,-0.46,none,noise
-8b1ed4487249,AIR.PA,Airbus,2026-12-18,German Armed Forces awards contract to Airbus for space-based missile detection satellites,2026-12-17T18:24:37Z,2026-12-17T21:25:14Z,True,up,notable,0.8,none,noise,0.16,none,noise
 f270cb96b7b7,MC.PA,LVMH,2026-12-17,LVMH Moët Hennessy Louis Vuitton stock: Bernstein cuts rating,2026-12-17T16:17:59Z,2026-12-17T21:26:14Z,False,down,notable,0.8,down,notable,0.23,none,noise
 2c8691e67a5e,RMS.PA,Hermes,2026-12-17,"Bernstein downgrades 5 luxury stocks, sees a ""bumpy ride"" for the sector in 2027",2026-12-17T13:56:56Z,2026-12-17T21:26:14Z,False,down,notable,0.8,down,notable,-0.88,none,noise
-f55c714ea0af,OR.PA,L'Oreal,2026-12-18,L’Oréal deepens luxury push and strengthens Armani ties with strategic stake,2026-12-17T18:16:06Z,2026-12-17T21:26:14Z,True,up,notable,0.8,none,noise,-0.09,none,noise
 d89c7aaf4442,KER.PA,Kering,2026-12-17,Kering stock: Bernstein cuts rating and target to EUR 155,2026-12-17T16:25:47Z,2026-12-17T21:26:26Z,False,down,notable,0.8,down,notable,-0.53,none,noise
-6beaed8c1bc8,RI.PA,Pernod Ricard,2026-12-18,"Pernod Ricard to file confidential IPO papers in India on Friday, eyes $1 billion",2026-12-17T18:40:59Z,2026-12-17T21:27:01Z,True,up,notable,0.8,none,noise,-0.71,none,noise
-7fa2734180bc,SAN.MC,Banco Santander,2026-12-18,Santander Signals Buyback Overshoot as Shareholders Back Brazil Exchange Offer,2026-12-17T23:52:58Z,2026-12-18T02:29:03Z,True,up,notable,0.8,up,notable,-0.19,none,noise
-95fbcda79b69,ASML.AS,ASML,2026-12-18,"Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",2026-12-18T15:06:02Z,2026-12-18T21:15:38Z,False,up,notable,0.8,none,noise,0.23,none,noise
 9f0c16772f23,MC.PA,LVMH,2026-11-12,LVMH | Asian clients desert Louis Vuitton's French stores,2026-11-12T06:51:39Z,2026-11-12T22:50:37Z,False,down,notable,0.75,none,noise,0.2,none,noise
 d6e2d2a64dd2,RO.SW,Roche,2026-11-19,Biocon gets EU nod for breast cancer blockbuster Perjeta biosimilar,2026-11-19T15:19:08Z,2026-11-20T14:09:12Z,False,down,notable,0.75,none,noise,0.18,none,noise
 06b9a10b6234,HM-B.ST,H&M,2026-11-23,"Swedish billionaire Stefan Persson's family lifts H&M stake to 69%, risking index exit",2026-11-22T12:40:28Z,2026-11-22T13:32:40Z,True,down,notable,0.75,none,noise,0.38,none,noise
@@ -577,10 +562,7 @@ f6736dc22db8,ASML.AS,ASML,2026-12-16,UBS Puts ASML High-NA at €9B a Year by 20
 e48affacee23,RO.SW,Roche,2026-12-17,Roche Holding stock: Citi raises target to CHF 475,2026-12-16T16:52:49Z,2026-12-16T23:31:36Z,True,up,notable,0.7,up,notable,0.13,none,noise
 20b404f6bd40,UCG.MI,UniCredit,2026-12-17,UniCredit stock: Bank discloses Commerzbank share purchases,2026-12-16T16:39:43Z,2026-12-16T23:34:34Z,True,none,notable,0.7,none,noise,1.11,up,notable
 d6be240adf15,SIE.DE,Siemens,2026-12-17,BMW Taps Siemens Software for Neue Klasse Brains as Barclays Turns Bullish on the Stock,2026-12-17T15:43:04Z,2026-12-17T21:22:39Z,False,up,notable,0.7,none,noise,1.71,up,notable
-52a452238bbe,UBSG.SW,UBS,2026-12-18,"UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",2026-12-17T20:44:33Z,2026-12-17T21:23:47Z,True,up,notable,0.7,none,noise,-0.63,none,noise
-5b39d8360d51,SU.PA,Schneider Electric,2026-12-18,Schneider Electric says compliance costs now near margins,2026-12-17T22:26:00Z,2026-12-18T02:29:14Z,True,down,notable,0.7,none,noise,-0.27,none,noise
-b07142a68470,ITX.MC,Inditex,2026-12-18,LVMH Slips Behind Inditex as Bernstein Urges Growth Without Waiting for a Demand Rebound,2026-12-18T03:03:02Z,2026-12-18T21:15:28Z,False,up,notable,0.7,up,notable,0.48,none,noise
-764c755cd965,KER.PA,Kering,2026-12-18,Kering boss Luca de Meo turns on Gucci staff in blistering town hall,2026-12-18T11:33:11Z,2026-12-18T21:31:50Z,False,down,notable,0.7,none,noise,-1.09,down,notable
+b580faf5f0ea,1913.HK,Prada,2026-12-18,Italian luxury fashion houses investigating suspected ransomware attacks,2026-12-17T14:15:38Z,2026-12-17T21:26:38Z,True,down,notable,0.7,none,noise,-0.65,none,noise
 dac9f58f5a6f,SHEL.L,Shell,2026-11-12,THE SHELL LEAKS FILES — 11 NOVEMBER 2026,2026-11-11T21:57:24Z,2026-11-12T03:56:00Z,True,down,notable,0.6,none,noise,-0.18,none,noise
 c32feaf3e52f,MC.PA,LVMH,2026-11-16,"Luxury giants weigh price cuts as slump deepens; Gucci lowers prices, LVMH debates",2026-11-16T04:49:00Z,2026-11-17T00:55:48Z,False,down,notable,0.6,down,notable,0.34,none,noise
 6c28badb0982,CFR.SW,Richemont,2026-11-17,Richemont jewellery sales spike amid diamond takeover speculation,2026-11-17T00:01:57Z,2026-11-18T23:28:23Z,False,up,notable,0.6,none,noise,0.75,none,noise
@@ -717,11 +699,7 @@ bd7ac49b5a9d,ULVR.L,Unilever,2026-12-15,Unilever Pakistan Foods Limited (UPFL.KA
 34e127f39f4e,NOVO-B.CO,Novo Nordisk,2026-12-17,Novo's Wegovy drops into 2027 as a Times Square New Year's Eve celebration sponsor,2026-12-16T20:50:00Z,2026-12-16T23:34:26Z,True,none,noise,0.9,none,noise,-0.47,none,noise
 26b5aac3aee2,RMS.PA,Hermes,2026-12-16,Hermes store crash-and-grab robbery in Toronto,2026-12-15T23:55:15Z,2026-12-16T23:35:29Z,False,none,noise,0.9,none,noise,-1.29,down,notable
 c1e4c14ef6de,ABI.BR,AB InBev,2026-12-17,Anheuser-Busch expands Tunnel to Towers partnership for 9/11 anniversary,2026-12-16T18:58:36Z,2026-12-17T12:02:57Z,True,none,noise,0.9,none,noise,-1.77,down,notable
-f96df8448bfe,ABBN.SW,ABB,2026-12-18,ABB Ltd : Bernstein reaffirms its Neutral rating,2026-12-17T17:32:32Z,2026-12-17T21:24:21Z,True,none,noise,0.9,none,noise,-0.07,none,noise
 350d2d16ce59,ULVR.L,Unilever,2026-12-17,Benjie Yap to move to Unilever Global after 3 years in Indonesian arm,2026-12-17T11:05:00Z,2026-12-17T21:26:14Z,False,none,noise,0.9,none,noise,-1.68,down,notable
-69394d832ce2,IBE.MC,Iberdrola,2026-12-18,Long-term renewable heat: how HPAs can electrify and decarbonise industry,2026-12-18T10:05:42Z,2026-12-18T11:37:06Z,True,none,noise,0.9,none,noise,-0.38,none,noise
-7e3caffb25c3,CFR.SW,Richemont,2026-12-18,Michigan Watchmaker Suleman Qureshi Completes Cartier Technical Training in Texas,2026-12-18T06:36:09Z,2026-12-18T11:38:07Z,True,none,noise,0.9,none,noise,0.5,none,noise
-2a58f2156a5d,SHEL.L,Shell,2026-12-18,Shell plc Buys Back Over 2.25 Million Shares for Cancellation on 17 December 2026,2026-12-18T12:09:00Z,2026-12-18T21:21:04Z,False,up,noise,0.9,none,noise,0.72,none,noise
 15a5cf6fd3b6,CPR.MI,Campari,2026-11-11,Campari stock keeps outlook as aperitifs lift nine-month sales,2026-11-11T01:48:00Z,2026-11-11T12:27:33Z,True,none,noise,0.8,none,noise,-0.33,none,noise
 6a7a0ec9a6b3,BBVA.MC,BBVA,2026-11-11,BBVA : Corporate Presentation 3Q26,2026-11-11T14:16:06Z,2026-11-11T19:04:17Z,False,none,noise,0.8,none,noise,-0.63,none,noise
 185721c5d60c,ITX.MC,Inditex,2026-11-11,Inditex backs $400m fund to help fashion suppliers cut carbon and waste,2026-11-11T12:14:53Z,2026-11-12T03:55:33Z,False,none,noise,0.8,down,notable,-0.71,none,noise
@@ -867,15 +845,12 @@ fed42697da07,SU.PA,Schneider Electric,2026-12-15,Schneider Electric promotes Jan
 c559d5978c20,TTE.PA,TotalEnergies,2026-12-16,TotalEnergies and Sembcorp team up on LNG bunkering in Singapore,2026-12-16T13:20:09Z,2026-12-16T16:10:09Z,True,none,noise,0.8,none,noise,0.49,none,noise
 7f88066e98d3,ABBN.SW,ABB,2026-12-16,ABB Ltd : Deutsche Bank is Neutral,2026-12-16T09:07:11Z,2026-12-16T16:10:52Z,True,none,noise,0.8,none,noise,-0.29,none,noise
 75ea41ba0d60,BRBY.L,Burberry,2026-12-16,Burberry concludes 170th anniversary celebrations in Shanghai with exhibition 'Ever Forward: The Archive on Stage',2026-12-16T15:08:51Z,2026-12-16T16:12:08Z,True,none,noise,0.8,none,noise,-1.77,down,notable
-1d8971560f71,HSBA.L,HSBC,2026-12-18,"HSBC Holdings Buys Back 980,000 Shares Across London and Hong Kong on 17 December 2026",2026-12-17T17:57:00Z,2026-12-17T21:21:17Z,True,up,noise,0.8,none,noise,0.2,none,noise
 1cd25ec42df3,ABBN.SW,ABB,2026-12-17,ABB and Meltio target on-site metal part production,2026-12-17T14:32:38Z,2026-12-17T21:24:21Z,False,none,noise,0.8,none,noise,0.97,none,noise
 3d501c6225e4,BATS.L,British American Tobacco,2026-12-17,British American Tobacco (LSE:BATS) Backs Its Progressive Dividend In A Pre-Close Update,2026-12-17T13:37:00Z,2026-12-17T21:26:14Z,False,up,noise,0.8,none,noise,-0.74,none,noise
 ca5359543758,CFR.SW,Richemont,2026-12-17,Scott Ruerup named CEO of luxury golf brand G/Fore,2026-12-17T09:07:29Z,2026-12-17T21:26:26Z,False,none,noise,0.8,none,noise,-0.18,none,noise
 5a902484ed72,1913.HK,Prada,2026-12-17,| Why Prada's new 1913 name matters more than shoppers will notice,2026-12-17T04:48:51Z,2026-12-17T21:26:38Z,False,none,noise,0.8,none,noise,-0.27,none,noise
 bc45e13e7078,BRBY.L,Burberry,2026-12-17,"Kepler Cheuvreux Trims Burberry PT, Keeps Buy Rating",2026-12-17T13:29:47Z,2026-12-17T21:26:38Z,False,none,noise,0.8,none,noise,-1.53,down,notable
 07cc514d527d,DGE.L,Diageo,2026-12-17,Diageo to end 20-year Drinkaware partnership,2026-12-17T13:03:02Z,2026-12-17T21:27:01Z,False,none,noise,0.8,none,noise,-1.67,down,notable
-dcc9d744e54d,ALV.DE,Allianz,2026-12-18,RBC Capital Sticks to Their Hold Rating for Allianz (0M6S),2026-12-18T05:06:50Z,2026-12-18T21:14:47Z,False,none,noise,0.8,none,noise,1.11,up,notable
-5b6e188c13f1,SAF.PA,Safran,2026-12-18,Safran signs support contract with LATAM Airlines Group for APU generators on Airbus A320 fleet,2026-12-18T08:48:38Z,2026-12-18T21:29:33Z,False,none,noise,0.8,none,noise,0.04,none,noise
 8f21eaa0c640,RO.SW,Roche,2026-11-11,Genentech at 50 and the making of modern biotech,2026-11-11T10:14:52Z,2026-11-11T12:10:46Z,True,none,noise,0.7,none,noise,-0.36,none,noise
 be8d052b34f4,TTE.PA,TotalEnergies,2026-11-11,"Consortia involving TotalEnergies, AG&P vie for $1.5 bln southern Vietnam LNG power plant",2026-11-11T09:21:29Z,2026-11-11T12:12:55Z,True,none,noise,0.7,none,noise,0.5,none,noise
 44ad77fbba2d,MC.PA,LVMH,2026-11-11,LVMH stock broadens AI rollout across six luxury sectors,2026-11-11T10:52:00Z,2026-11-11T12:22:26Z,True,none,noise,0.7,none,noise,-0.15,none,noise
@@ -953,10 +928,6 @@ f75549fac5e5,SAP.DE,SAP,2026-12-16,"SAP (XTRA:SAP) Moves 800,000 Payroll Records
 e07cd2d038f4,HM-B.ST,H&M,2026-12-16,Damage and faulty returns account for 92% of H&M's 2.1 million discarded garments,2026-12-15T23:57:00Z,2026-12-16T05:19:50Z,True,none,noise,0.7,none,noise,-0.51,none,noise
 fcb6e2d6301c,ABI.BR,AB InBev,2026-12-15,"FG Hails International Breweries’ ₦229bn Investment, 5,000 Jobs And ₦100bn Tax Contribution",2026-12-15T11:39:47Z,2026-12-16T05:20:01Z,False,none,noise,0.7,none,noise,0.78,none,noise
 0bafbbb8db49,IBE.MC,Iberdrola,2026-12-17,Iberdrola España and Nauterra join forces to electrify industrial heat at the Carballo factory (A Coruña),2026-12-16T17:07:21Z,2026-12-16T23:34:34Z,True,none,noise,0.7,none,noise,-0.07,none,noise
-c9309f42a1b9,NOVN.SW,Novartis,2026-12-18,Novartis Wins EU Approval for Cosentyx in Adolescent HS,2026-12-18T05:52:39Z,2026-12-18T11:27:58Z,True,up,noise,0.7,up,notable,-0.43,none,noise
-265fd5aeb825,MONC.MI,Moncler,2026-12-18,WHITESPACE and Moncler Grenoble Unveil Limited-Edition Snowboard Collaboration,2026-12-18T10:07:17Z,2026-12-18T11:38:07Z,True,none,noise,0.7,none,noise,0.13,none,noise
-7508dbda8da8,ABI.BR,AB InBev,2026-12-18,AB InBev India names former HUL executive Sairam Subramanian as marketing head,2026-12-18T07:04:14Z,2026-12-18T11:43:51Z,True,none,noise,0.7,none,noise,-0.13,none,noise
-7bfd787e5d05,SIE.DE,Siemens,2026-12-18,Siemens brings virtual SoC development to Google Cloud ...,2026-12-18T11:46:18Z,2026-12-18T21:22:51Z,False,none,noise,0.7,none,noise,-0.46,none,noise
 5695d6fe9b45,SAF.PA,Safran,2026-11-11,Safran launches FleetLife predictive maintenance service for aircraft,2026-11-11T08:22:05Z,2026-11-11T12:15:53Z,True,up,noise,0.6,none,noise,-0.44,none,noise
 11a19b3b331b,KER.PA,Kering,2026-11-12,Kering stock faces a Balenciaga reset as Martine Rose starts,2026-11-11T16:37:23Z,2026-11-12T03:55:33Z,True,none,noise,0.6,none,noise,-0.06,none,noise
 0e3be82a846a,BBVA.MC,BBVA,2026-11-12,Moves – BBVA hires Thomas Moore for securitized products team,2026-11-11T18:33:17Z,2026-11-12T03:56:26Z,True,none,noise,0.6,none,noise,-0.38,none,noise
@@ -1025,10 +996,7 @@ ca77c0e77620,BBVA.MC,BBVA,2026-12-16,The EIB and BBVA to mobilise up to €300 m
 f5ce4c055010,SU.PA,Schneider Electric,2026-12-17,Schneider Electric Opens New Intelligent-Building Headquarters,2026-12-16T16:36:07Z,2026-12-16T23:33:38Z,True,none,noise,0.6,none,noise,1.15,up,notable
 68930a9d08bf,HM-B.ST,H&M,2026-12-17,0% duty pact opens direct sourcing opportunities for global brands like Zara and H&M,2026-12-17T06:09:39Z,2026-12-17T12:02:43Z,True,up,noise,0.6,none,noise,-1.0,down,notable
 6be5ebdff0c9,MONC.MI,Moncler,2026-12-17,Moncler (BIT:MONC) Stock Sees Modest Fair Value Cut As Analysts Split On Risk,2026-12-17T15:12:45Z,2026-12-17T21:26:26Z,False,none,noise,0.6,down,notable,-0.03,none,noise
-9e2e0b17b76a,RCO.PA,Remy Cointreau,2026-12-18,Rémy Cointreau shutters Westland Distillery facility in US,2026-12-17T20:56:25Z,2026-12-17T21:27:13Z,True,down,noise,0.6,none,noise,0.24,none,noise
-513ce5c3c366,HM-B.ST,H&M,2026-12-18,"H&M global CEO seeks local edge against Uniqlo, Shein as profits fall",2026-12-17T21:47:00Z,2026-12-18T02:30:00Z,True,down,noise,0.6,down,notable,-0.16,none,noise
 b1d8f8449305,SAP.DE,SAP,2026-12-17,Hackers Exploit Critical SAP Flaw That Could Give Them Admin Access Without Passwords,2026-12-17T15:55:02Z,2026-12-18T21:23:23Z,False,none,noise,0.6,none,noise,0.74,none,noise
-2b89191e2576,BATS.L,British American Tobacco,2026-12-18,"Crude bombs, petrol bombs hurled at BAT warehouse in Kushtia",2026-12-18T11:36:00Z,2026-12-18T21:31:39Z,False,none,noise,0.6,none,noise,-0.75,none,noise
 3fc7396acc9f,RMS.PA,Hermes,2026-11-12,Hermès International stock faces China drag as leather goods hold up,2026-11-11T17:22:29Z,2026-11-12T22:50:46Z,False,down,noise,0.5,none,noise,-0.14,none,noise
 f72d4ba3ea1d,MONC.MI,Moncler,2026-11-12,Moncler’s Fifth Avenue Store Signals Luxury’s US Push,2026-11-11T17:06:59Z,2026-11-12T22:50:54Z,False,up,noise,0.5,none,noise,-0.3,none,noise
 4e4d29e62230,RMS.PA,Hermes,2026-11-13,The Missing Hermès Shares and LVMH’s Hidden Stake,2026-11-12T23:44:42Z,2026-11-13T03:30:23Z,True,none,noise,0.5,none,noise,-0.53,none,noise
@@ -1048,8 +1016,6 @@ f2795360e039,BBVA.MC,BBVA,2026-12-08,"Three Spanish banks debut post-quantum shi
 1e2804af7f1e,OR.PA,L'Oreal,2026-12-09,L'Oréal : Bernstein remains Neutral,2026-12-08T18:15:20Z,2026-12-09T07:51:55Z,True,none,noise,0.5,none,noise,-0.37,none,noise
 3c4edb79a18b,CFR.SW,Richemont,2026-12-08,COMPAGNIE FINANCIERE RICHEMONT : Goldman Sachs maintains a Buy rating,2026-12-08T13:20:30Z,2026-12-09T07:51:55Z,False,none,noise,0.5,none,noise,-0.33,none,noise
 905157b273fa,CFR.SW,Richemont,2026-12-16,China’s Luxury Pullback Resets Growth Math for European Houses and Bangkok Malls,2026-12-16T03:37:46Z,2026-12-16T05:19:38Z,True,down,noise,0.5,none,noise,-1.42,down,notable
-5f2edeb3e236,BRBY.L,Burberry,2026-12-18,Burberry Opens Its Largest-Ever Exhibition in Shanghai for Its 170th Anniversary,2026-12-17T19:23:36Z,2026-12-18T02:29:54Z,True,none,noise,0.5,none,noise,-0.52,none,noise
-d81962ddb385,SAP.DE,SAP,2026-12-18,Can SAP Achieve Its EUR 10B Free Cash Flow Target Amid Macro Risks?,2026-12-18T13:56:00Z,2026-12-18T21:23:23Z,False,none,noise,0.5,none,noise,0.61,none,noise
 8d4e1170e884,SAF.PA,Safran,2026-11-19,Rafale Source Code Stays in France: Partnership or Assembly?,2026-11-19T15:00:00Z,2026-11-19T23:47:21Z,False,none,noise,0.4,none,noise,-0.12,none,noise
 51b3e5413368,SAF.PA,Safran,2026-11-20,"Safran’s Naval Decoy Launcher NGDS HK Now Kills Too, 88 Guided 70mm Rockets Added Alongside Chaff, Flares",2026-11-19T18:08:21Z,2026-11-19T23:47:21Z,True,none,noise,0.4,none,noise,-0.45,none,noise
 59c049b6a12b,1913.HK,Prada,2026-11-25,Thai Star Becky Armstrong Enters Miu Miu’s Fashion Circle As Brand Ambassador,2026-11-24T09:44:38Z,2026-11-25T01:35:12Z,True,up,noise,0.3,none,noise,0.93,none,noise
