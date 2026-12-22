@@ -1,26 +1,26 @@
 {
-  "updated_utc": "2026-12-21T23:50:25Z",
+  "updated_utc": "2026-12-22T02:53:10Z",
   "start_date": "2026-11-11",
   "all": {
     "llm": {
-      "n": 1066,
-      "size_accuracy": 0.45,
+      "n": 1061,
+      "size_accuracy": 0.451,
       "move_precision": 0.263,
-      "move_recall": 0.593,
-      "direction_accuracy_on_moves": 0.569,
-      "direction_n": 174
+      "move_recall": 0.592,
+      "direction_accuracy_on_moves": 0.561,
+      "direction_n": 173
     },
     "keyword_baseline": {
-      "n": 1066,
-      "size_accuracy": 0.64,
-      "move_precision": 0.296,
-      "move_recall": 0.287,
-      "direction_accuracy_on_moves": 0.569,
-      "direction_n": 72
+      "n": 1061,
+      "size_accuracy": 0.638,
+      "move_precision": 0.293,
+      "move_recall": 0.285,
+      "direction_accuracy_on_moves": 0.563,
+      "direction_n": 71
     },
     "always_no_move": {
-      "n": 1066,
-      "size_accuracy": 0.749,
+      "n": 1061,
+      "size_accuracy": 0.748,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -29,24 +29,24 @@
   },
   "pre_close": {
     "llm": {
-      "n": 591,
-      "size_accuracy": 0.421,
-      "move_precision": 0.263,
+      "n": 588,
+      "size_accuracy": 0.423,
+      "move_precision": 0.265,
       "move_recall": 0.587,
-      "direction_accuracy_on_moves": 0.52,
+      "direction_accuracy_on_moves": 0.51,
       "direction_n": 102
     },
     "keyword_baseline": {
-      "n": 591,
-      "size_accuracy": 0.646,
+      "n": 588,
+      "size_accuracy": 0.645,
       "move_precision": 0.333,
       "move_recall": 0.297,
       "direction_accuracy_on_moves": 0.568,
       "direction_n": 44
     },
     "always_no_move": {
-      "n": 591,
-      "size_accuracy": 0.738,
+      "n": 588,
+      "size_accuracy": 0.736,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -54,5 +54,5 @@
     }
   },
   "headlines_labelled": 33187,
-  "company_days_scored": 1066
+  "company_days_scored": 1061
 }
