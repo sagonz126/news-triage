@@ -1,26 +1,26 @@
 {
-  "updated_utc": "2026-12-29T13:59:17Z",
+  "updated_utc": "2026-12-29T22:54:08Z",
   "start_date": "2026-11-11",
   "all": {
     "llm": {
-      "n": 1168,
-      "size_accuracy": 0.445,
-      "move_precision": 0.251,
-      "move_recall": 0.6,
+      "n": 1205,
+      "size_accuracy": 0.437,
+      "move_precision": 0.241,
+      "move_recall": 0.598,
       "direction_accuracy_on_moves": 0.563,
       "direction_n": 183
     },
     "keyword_baseline": {
-      "n": 1168,
-      "size_accuracy": 0.642,
-      "move_precision": 0.276,
-      "move_recall": 0.282,
+      "n": 1205,
+      "size_accuracy": 0.641,
+      "move_precision": 0.263,
+      "move_recall": 0.281,
       "direction_accuracy_on_moves": 0.554,
       "direction_n": 74
     },
     "always_no_move": {
-      "n": 1168,
-      "size_accuracy": 0.76,
+      "n": 1205,
+      "size_accuracy": 0.767,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -29,30 +29,30 @@
   },
   "pre_close": {
     "llm": {
-      "n": 666,
-      "size_accuracy": 0.416,
-      "move_precision": 0.25,
-      "move_recall": 0.604,
+      "n": 698,
+      "size_accuracy": 0.404,
+      "move_precision": 0.235,
+      "move_recall": 0.6,
       "direction_accuracy_on_moves": 0.509,
       "direction_n": 110
     },
     "keyword_baseline": {
-      "n": 666,
-      "size_accuracy": 0.65,
-      "move_precision": 0.306,
-      "move_recall": 0.293,
+      "n": 698,
+      "size_accuracy": 0.646,
+      "move_precision": 0.282,
+      "move_recall": 0.291,
       "direction_accuracy_on_moves": 0.543,
       "direction_n": 46
     },
     "always_no_move": {
-      "n": 666,
-      "size_accuracy": 0.754,
+      "n": 698,
+      "size_accuracy": 0.764,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
       "direction_n": 0
     }
   },
-  "headlines_labelled": 37792,
-  "company_days_scored": 1168
+  "headlines_labelled": 38226,
+  "company_days_scored": 1205
 }
