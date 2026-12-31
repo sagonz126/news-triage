@@ -1,26 +1,26 @@
 {
-  "updated_utc": "2026-12-30T22:55:36Z",
+  "updated_utc": "2026-12-31T01:57:43Z",
   "start_date": "2026-11-11",
   "all": {
     "llm": {
-      "n": 1234,
-      "size_accuracy": 0.443,
-      "move_precision": 0.238,
+      "n": 1205,
+      "size_accuracy": 0.437,
+      "move_precision": 0.241,
       "move_recall": 0.598,
       "direction_accuracy_on_moves": 0.563,
       "direction_n": 183
     },
     "keyword_baseline": {
-      "n": 1234,
-      "size_accuracy": 0.645,
-      "move_precision": 0.259,
+      "n": 1205,
+      "size_accuracy": 0.641,
+      "move_precision": 0.263,
       "move_recall": 0.281,
       "direction_accuracy_on_moves": 0.554,
       "direction_n": 74
     },
     "always_no_move": {
-      "n": 1234,
-      "size_accuracy": 0.772,
+      "n": 1205,
+      "size_accuracy": 0.767,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -29,24 +29,24 @@
   },
   "pre_close": {
     "llm": {
-      "n": 719,
-      "size_accuracy": 0.412,
-      "move_precision": 0.231,
+      "n": 698,
+      "size_accuracy": 0.404,
+      "move_precision": 0.235,
       "move_recall": 0.6,
       "direction_accuracy_on_moves": 0.509,
       "direction_n": 110
     },
     "keyword_baseline": {
-      "n": 719,
-      "size_accuracy": 0.651,
-      "move_precision": 0.276,
+      "n": 698,
+      "size_accuracy": 0.646,
+      "move_precision": 0.282,
       "move_recall": 0.291,
       "direction_accuracy_on_moves": 0.543,
       "direction_n": 46
     },
     "always_no_move": {
-      "n": 719,
-      "size_accuracy": 0.771,
+      "n": 698,
+      "size_accuracy": 0.764,
       "move_precision": null,
       "move_recall": 0.0,
       "direction_accuracy_on_moves": null,
@@ -54,5 +54,5 @@
     }
   },
   "headlines_labelled": 39070,
-  "company_days_scored": 1234
+  "company_days_scored": 1205
 }
