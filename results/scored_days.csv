@@ -1101,6 +1101,8 @@ fc7dcf237d67,SU.PA,Schneider Electric,2026-12-22,"Schneider Electric, Outsight T
 8e4afc94c6e9,RR.L,Rolls-Royce,2026-12-23,"Berenberg Keeps Buy Rating and 1,900-Pence Target on Rolls-Royce",2026-12-23T08:30:40Z,2026-12-23T22:00:59Z,False,up,noise,0.7,none,noise,0.08,none,noise
 99c2b0da1a3f,CFR.SW,Richemont,2026-12-23,COMPAGNIE FINANCIERE RICHEMONT : Gets a Buy rating from Jefferies,2026-12-23T12:23:23Z,2026-12-23T22:04:31Z,False,up,noise,0.7,none,noise,-0.35,none,noise
 205d96e58e1e,ABBN.SW,ABB,2026-12-29,"ABB Ltd: ABB share buybacks - December 17, 2026 - December 23, 2026",2026-12-24T10:00:03Z,2026-12-24T12:37:04Z,True,none,noise,0.7,none,noise,0.29,none,noise
+10fce935dc82,RO.SW,Roche,2026-12-30,Roche Holding stock: China label adds Gazyva kidney use,2026-12-29T16:44:54Z,2026-12-29T22:50:57Z,True,up,noise,0.7,none,noise,-0.14,none,noise
+494dbaa6d2d4,UBSG.SW,UBS,2026-12-30,FINRA Fines UBS $2.4 Million Over Best Execution Failures Tied to Affiliate Order Routing,2026-12-30T13:12:34Z,2026-12-30T22:51:33Z,False,down,noise,0.7,none,noise,-0.32,none,noise
 5695d6fe9b45,SAF.PA,Safran,2026-11-11,Safran launches FleetLife predictive maintenance service for aircraft,2026-11-11T08:22:05Z,2026-11-11T12:15:53Z,True,up,noise,0.6,none,noise,-0.44,none,noise
 11a19b3b331b,KER.PA,Kering,2026-11-12,Kering stock faces a Balenciaga reset as Martine Rose starts,2026-11-11T16:37:23Z,2026-11-12T03:55:33Z,True,none,noise,0.6,none,noise,-0.06,none,noise
 0e3be82a846a,BBVA.MC,BBVA,2026-11-12,Moves – BBVA hires Thomas Moore for securitized products team,2026-11-11T18:33:17Z,2026-11-12T03:56:26Z,True,none,noise,0.6,none,noise,-0.38,none,noise
@@ -1175,6 +1177,8 @@ a67db39bed52,BRBY.L,Burberry,2026-12-18,"Jason Statham Lands Major Burberry Deal
 2a42180c6b10,CFR.SW,Richemont,2026-12-21,Billionaire Johann Rupert's Richemont beats luxury rivals,2026-12-21T10:52:30Z,2026-12-21T13:19:33Z,True,up,noise,0.6,up,notable,-0.87,none,noise
 215badfb4409,OR.PA,L'Oreal,2026-12-22,Judge Certifies L’Oreal Garnier Fructis Flammable Serum Class Action,2026-12-21T21:18:16Z,2026-12-22T22:06:37Z,False,none,noise,0.6,none,noise,-0.48,none,noise
 af2b7d2d45e9,ITX.MC,Inditex,2026-12-29,Inditex Inventory Rose 13.4 Percent as Nine-Month Sales Grew 8.4 Percent,2026-12-28T03:36:55Z,2026-12-28T14:34:03Z,True,none,noise,0.6,none,noise,-0.11,none,noise
+48b28e0b84d8,NOVN.SW,Novartis,2026-12-30,Novartis (SWX:NOVN) Misses On VAYHIT1 As Its Fair Value Case Stays In Focus,2026-12-29T17:08:52Z,2026-12-29T22:50:57Z,True,none,noise,0.6,down,notable,-0.0,none,noise
+b7f3bcf1c6b3,ABBN.SW,ABB,2026-12-30,ABB stock: Morocco publishes Ziehl-Abegg acquisition filing,2026-12-30T16:18:19Z,2026-12-30T22:52:31Z,False,none,noise,0.6,none,noise,-0.28,none,noise
 3fc7396acc9f,RMS.PA,Hermes,2026-11-12,Hermès International stock faces China drag as leather goods hold up,2026-11-11T17:22:29Z,2026-11-12T22:50:46Z,False,down,noise,0.5,none,noise,-0.14,none,noise
 f72d4ba3ea1d,MONC.MI,Moncler,2026-11-12,Moncler’s Fifth Avenue Store Signals Luxury’s US Push,2026-11-11T17:06:59Z,2026-11-12T22:50:54Z,False,up,noise,0.5,none,noise,-0.3,none,noise
 4e4d29e62230,RMS.PA,Hermes,2026-11-13,The Missing Hermès Shares and LVMH’s Hidden Stake,2026-11-12T23:44:42Z,2026-11-13T03:30:23Z,True,none,noise,0.5,none,noise,-0.53,none,noise
